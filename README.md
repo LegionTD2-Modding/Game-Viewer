@@ -42,10 +42,10 @@ you start and stop it yourself.
 2. Install and start Game Viewer, with [uv](https://docs.astral.sh/uv/):
 
    ```sh
-   uvx --from git+https://github.com/LegionTD2-Modding/kidev.game-viewer game-viewer
+   uvx --from git+https://github.com/LegionTD2-Modding/Game-Viewer game-viewer
    ```
 
-   or with pip: `pip install git+https://github.com/LegionTD2-Modding/kidev.game-viewer`, then
+   or with pip: `pip install git+https://github.com/LegionTD2-Modding/Game-Viewer`, then
    `game-viewer`.
 
 It waits for the game, and opens a tab at each game the client shows. A game that ends keeps its

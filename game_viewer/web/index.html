@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Viewer</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/viewer.css">
+</head>
+<body>
+<main>
+  <div id="stage">
+    <div id="map"><p class="empty">Waiting for the game.</p></div>
+    <svg id="fx" class="fx" aria-hidden="true"></svg>
+  </div>
+  <div id="unit-card" class="unit-card" hidden></div>
+  <aside>
+    <div class="side-wrap">
+      <div id="side"></div>
+      <div id="banner" hidden></div>
+    </div>
+    <div class="bottom">
+      <div id="stream" class="card stream" hidden></div>
+      <div id="logs" hidden></div>
+    </div>
+  </aside>
+</main>
+<script src="/static/map.js"></script>
+<script src="/static/units.js"></script>
+<script src="/static/fx.js"></script>
+<script src="/static/panel.js"></script>
+<script src="/static/viewer.js"></script>
+<script>GameViewer.start(document, window);</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kidev-game-viewer"
+version = "0.1.0"
+description = "Draw each Legion TD 2 game the client shows in a browser tab, live, from ProLeak's stream."
+readme = "README.md"
+license = "AGPL-3.0-only"
+requires-python = ">=3.12"
+dependencies = ["proleak>=0.1"]
+
+[project.scripts]
+game-viewer = "game_viewer.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["game_viewer"]
